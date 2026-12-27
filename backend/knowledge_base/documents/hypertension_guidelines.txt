@@ -1,0 +1,44 @@
+# Clinical Practice Guidelines: Prevention, Detection, and Management of High Blood Pressure in Adults
+Source: American College of Cardiology (ACC) / American Heart Association (AHA) & World Health Organization (WHO)
+
+## 1. Classification of Blood Pressure
+Blood pressure categories in adults (based on average of >= 2 seated measurements on >= 2 clinical encounters):
+- Normal: Systolic < 120 mmHg and diastolic < 80 mmHg.
+- Elevated: Systolic 120-129 mmHg and diastolic < 80 mmHg.
+- Stage 1 Hypertension: Systolic 130-139 mmHg or diastolic 80-89 mmHg.
+- Stage 2 Hypertension: Systolic >= 140 mmHg or diastolic >= 90 mmHg.
+- Hypertensive Crisis: Systolic > 180 mmHg and/or diastolic > 120 mmHg, requiring immediate clinical evaluation. Presence of target organ damage (encephalopathy, acute coronary syndrome, aortic dissection, acute renal failure) distinguishes hypertensive emergency from urgency.
+
+## 2. Etiology and Risk Factors
+Hypertension is categorized into primary (essential) and secondary forms:
+- Primary (Essential) Hypertension (approx. 90-95% of cases):
+  - Pathogenesis involves multifactorial genetic and environmental interactions, neurohormonal activation (sympathetic nervous system and renin-angiotensin-aldosterone system), and peripheral vascular resistance.
+  - Modifiable risk factors: High dietary sodium intake (> 2,000-2,300 mg/day), low dietary potassium intake, excess adiposity/obesity, physical inactivity, excessive alcohol intake, and chronic psychosocial stress.
+  - Non-modifiable risk factors: Advancing age, family history of premature cardiovascular disease, and chronic kidney disease.
+- Secondary Hypertension (approx. 5-10% of cases):
+  - Identifiable underlying causes including: Renal parenchymal disease, renovascular hypertension (renal artery stenosis), primary aldosteronism (Conn syndrome), obstructive sleep apnea (OSA), Cushing syndrome, pheochromocytoma, and drug-induced hypertension (NSAIDs, oral contraceptives, systemic corticosteroids, decongestants).
+
+## 3. Clinical Manifestations and End-Organ Damage
+Hypertension is frequently termed the "silent killer" because it is usually asymptomatic until target organ damage occurs:
+- Cardiovascular: Left ventricular hypertrophy (LVH), heart failure with preserved or reduced ejection fraction (HFpEF/HFrEF), coronary artery disease, angina, myocardial infarction, thoracic/abdominal aortic aneurysms.
+- Cerebrovascular: Transient ischemic attacks (TIA), ischemic strokes, intracerebral hemorrhages, vascular cognitive impairment.
+- Renal: Hypertensive nephrosclerosis, microalbuminuria, progressive decline in estimated glomerular filtration rate (eGFR).
+- Retinal: Hypertensive retinopathy including arteriolar narrowing, arteriovenous nicking, flame hemorrhages, cotton-wool spots, and optic disc edema (papilledema).
+
+## 4. Evidence-Based Non-Pharmacological Interventions
+Lifestyle modifications lower systolic blood pressure significantly and serve as the cornerstone of therapy:
+- Weight Reduction: Achieving and maintaining normal BMI (18.5-24.9 kg/m²). Expect approximately 1 mmHg systolic reduction per 1 kg of body weight lost.
+- DASH Diet (Dietary Approaches to Stop Hypertension): Rich in fruits, vegetables, whole grains, and low-fat dairy products, with reduced saturated and total fat. Anticipated SBP reduction: ~11 mmHg.
+- Dietary Sodium Restriction: Aim for optimal intake < 1,500 mg/day, or at least a 1,000 mg/day reduction. Anticipated SBP reduction: 5-6 mmHg.
+- Enhanced Potassium Intake: Dietary potassium 3,500-5,000 mg/day (unless contraindicated by chronic kidney disease or potassium-sparing medications). Anticipated SBP reduction: 4-5 mmHg.
+- Physical Aerobic Exercise: 90-150 minutes/week of moderate aerobic exercise (65-75% heart rate reserve), plus dynamic resistance exercises. Anticipated SBP reduction: 5-8 mmHg.
+- Alcohol Moderation: Limit consumption to <= 2 standard drinks daily for men and <= 1 for women. Anticipated SBP reduction: ~4 mmHg.
+
+## 5. Pharmacotherapy Guidelines
+For Stage 1 Hypertension with 10-year ASCVD risk >= 10%, or Stage 2 Hypertension:
+- First-Line Antihypertensive Drug Classes:
+  1. Thiazide-type Diuretics (Chlorthalidone preferred over hydrochlorothiazide due to prolonged half-life and proven cardiovascular event reduction).
+  2. Angiotensin-Converting Enzyme (ACE) Inhibitors (e.g., Lisinopril, Enalapril) or Angiotensin Receptor Blockers (ARBs, e.g., Losartan, Valsartan). ACE inhibitors and ARBs should never be used simultaneously.
+  3. Calcium Channel Blockers (CCBs, dihydropyridine class, e.g., Amlodipine).
+- Initiation with Two First-Line Agents: Recommended for patients with Stage 2 hypertension and an average BP more than 20/10 mmHg above target.
+- Target Blood Pressure: < 130/80 mmHg is recommended for most non-institutionalized hypertensive adults.

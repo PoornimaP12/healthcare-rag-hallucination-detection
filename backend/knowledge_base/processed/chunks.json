@@ -1,0 +1,302 @@
+[
+  {
+    "chunk_id": "doc_anemia_guidelines_chunk_0000",
+    "document_id": "doc_anemia_guidelines",
+    "document_name": "anemia_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Prevention, Diagnosis, and Management of Iron Deficiency Anemia",
+    "source": "World Health Organization (WHO) Nutritional Guidance & American Gastroenterological Association (AGA) Guidelines",
+    "section": "Overview",
+    "text": "# Clinical Practice Guidelines: Prevention, Diagnosis, and Management of Iron Deficiency Anemia Source: World Health Organization (WHO) Nutritional Guidance & American Gastroenterological Association (AGA) Guidelines",
+    "word_count": 25
+  },
+  {
+    "chunk_id": "doc_anemia_guidelines_chunk_0001",
+    "document_id": "doc_anemia_guidelines",
+    "document_name": "anemia_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Prevention, Diagnosis, and Management of Iron Deficiency Anemia",
+    "source": "World Health Organization (WHO) Nutritional Guidance & American Gastroenterological Association (AGA) Guidelines",
+    "section": "1. Definition, Epidemiology, and Physiological Role of Iron",
+    "text": "Anemia is defined by the World Health Organization as a reduction in circulating hemoglobin concentration below physiological thresholds: - Adult Men: Hemoglobin < 13.0 g/dL (130 g/L) or hematocrit < 39%. - Non-pregnant Adult Women: Hemoglobin < 12.0 g/dL (120 g/L) or hematocrit < 36%. - Pregnant Women: Hemoglobin < 11.0 g/dL (110 g/L) in the first and third trimesters, and < 10.5 g/dL in the second trimester. Iron is an essential trace element required for the synthesis of hemoglobin (oxygen transport in erythrocytes), myoglobin (oxygen storage in myocytes), and cytochrome enzymes (mitochondrial oxidative phosphorylation). Iron deficiency occurs when systemic iron stores (primarily ferritin and hemosiderin in the reticuloendothelial system and hepatocytes) become depleted, leading to impaired erythropoiesis and microcytic hypochromic red blood cell indices.",
+    "word_count": 125
+  },
+  {
+    "chunk_id": "doc_anemia_guidelines_chunk_0002",
+    "document_id": "doc_anemia_guidelines",
+    "document_name": "anemia_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Prevention, Diagnosis, and Management of Iron Deficiency Anemia",
+    "source": "World Health Organization (WHO) Nutritional Guidance & American Gastroenterological Association (AGA) Guidelines",
+    "section": "2. Etiology and Primary Mechanisms",
+    "text": "Iron deficiency anemia (IDA) is fundamentally a manifestation of an underlying pathological process rather than an isolated diagnosis. Principal etiologies include: 1. Chronic Occult Blood Loss: - Gastrointestinal Bleeding: Peptic ulcer disease, erosive gastritis, colorectal malignancy, adenomatous polyps, angiodysplasia, celiac disease, inflammatory bowel disease (Crohn disease, ulcerative colitis), and chronic use of nonsteroidal anti-inflammatory drugs (NSAIDs) or aspirin. - Genitourinary / Gynecological: Heavy menstrual bleeding (menorrhagia), uterine fibroids, endometrial pathology. 2. Inadequate Dietary Iron Intake: Diets devoid of bioavailable heme iron (strict veganism or malnutrition without adequate micronutrient fortification). 3. Impaired Gastrointestinal Absorption: Celiac sprue, autoimmune gastritis, Helicobacter pylori infection, prior bariatric surgery (Roux-en-Y gastric bypass), or chronic pharmacotherapy with proton pump inhibitors (PPIs) which impair gastric acidification necessary for ferric-to-ferrous conversion. 4. Elevated Physiological Demand: Rapid infant and adolescent growth phases, repeated blood donations, and pregnancy/lactation where fetal-placental requirements exceed baseline maternal stores.",
+    "word_count": 144
+  },
+  {
+    "chunk_id": "doc_anemia_guidelines_chunk_0003",
+    "document_id": "doc_anemia_guidelines",
+    "document_name": "anemia_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Prevention, Diagnosis, and Management of Iron Deficiency Anemia",
+    "source": "World Health Organization (WHO) Nutritional Guidance & American Gastroenterological Association (AGA) Guidelines",
+    "section": "3. Characteristic Clinical Manifestations",
+    "text": "Clinical signs and symptoms of iron deficiency anemia develop insidiously as tissue oxygen delivery declines: - Constitutional Symptoms: Severe generalized fatigue, generalized weakness, decreased exercise tolerance, lethargy, lightheadedness, and impaired cognitive concentration. - Cardiovascular Compensatory Signs: Tachycardia, palpitations, flow murmurs, and dyspnea on exertion. - Dermatological and Mucocutaneous Signs: Pallor of the skin, conjunctivae, mucous membranes, and palmar creases. - Distinct Pathognomonic Features of Severe Iron Deficiency: - Koilonychia: Spoon-shaped, thin, brittle fingernails with raised lateral ridges. - Atrophic Glossitis: Smooth, erythemic, painful depapillated tongue. - Angular Cheilitis: Painful fissures, maceration, and ulceration at the labial commissures. - Pica: Compulsive craving and ingestion of non-nutritive substances, most frequently ice (pagophagia), clay/dirt (geophagia), or starch (amylophagia). - Restless Legs Syndrome (Willis-Ekbom disease): Disagreeable paresthesias in lower extremities relieved by movement.",
+    "word_count": 129
+  },
+  {
+    "chunk_id": "doc_anemia_guidelines_chunk_0004",
+    "document_id": "doc_anemia_guidelines",
+    "document_name": "anemia_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Prevention, Diagnosis, and Management of Iron Deficiency Anemia",
+    "source": "World Health Organization (WHO) Nutritional Guidance & American Gastroenterological Association (AGA) Guidelines",
+    "section": "4. Laboratory Diagnostic Evaluation",
+    "text": "- Complete Blood Count (CBC) and Peripheral Blood Smear: - Microcytic (Mean Corpuscular Volume MCV < 80 fL) and hypochromic (Mean Corpuscular Hemoglobin MCH < 27 pg) erythrocytes. - Elevated Red Cell Distribution Width (RDW > 14.5%), reflecting anisocytosis (variation in red blood cell sizes). - Thrombocytosis (reactive platelet count elevation frequently observed). - Iron Biomarker Panel: - Serum Ferritin: The single most specific biochemical marker for total body iron stores. Ferritin < 30 ng/mL (< 30 mcg/L) is diagnostic of iron deficiency in the absence of inflammation. In the presence of acute or chronic inflammation (elevated CRP or ESR), ferritin acts as an acute-phase reactant; in such settings, a threshold of ferritin < 100 ng/mL strongly suggests concomitant iron deficiency. - Serum Iron and Total Iron Binding Capacity (TIBC): Low serum iron (< 50 mcg/dL) and high TIBC (> 400 mcg/dL). - Transferrin Saturation (TSAT = [Serum Iron / TIBC] * 100): TSAT < 20% indicates iron-deficient erythropoiesis.",
+    "word_count": 159
+  },
+  {
+    "chunk_id": "doc_anemia_guidelines_chunk_0005",
+    "document_id": "doc_anemia_guidelines",
+    "document_name": "anemia_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Prevention, Diagnosis, and Management of Iron Deficiency Anemia",
+    "source": "World Health Organization (WHO) Nutritional Guidance & American Gastroenterological Association (AGA) Guidelines",
+    "section": "5. Evidence-Based Prevention and Therapeutic Management",
+    "text": "1. Dietary Approaches and Nutritional Prevention: - Heme Iron Sources: Red meat (beef, liver), poultry, and fish. Heme iron has high bioavailability (15-35% intestinal absorption) and is unaffected by dietary inhibitors. - Non-Heme Iron Sources: Legumes (lentils, chickpeas, black beans), dark leafy green vegetables (spinach, kale), tofu, and iron-fortified cereals. Non-heme iron has lower bioavailability (2-20%). - Absorption Enhancers: Concomitant consumption of Ascorbic Acid (Vitamin C, >= 200 mg), citric acid, and animal tissue enhances non-heme iron absorption. - Dietary Inhibitors: Tannins and polyphenols (black tea, coffee, red wine), phytates (unrefined grains, legumes), calcium, and antacids significantly inhibit iron absorption; avoid consuming these within 2 hours of iron-rich meals or supplements. 2. Oral Iron Supplementation: - First-line therapy: Ferrous sulfate, ferrous fumarate, or ferrous gluconate supplying 50-100 mg of elemental iron. - Modern Alternate-Day Dosing: Administering oral iron on alternate days (every 48 hours) or once daily in the morning improves fractional iron absorption by preventing sustained elevations in serum hepcidin (the master regulator of iron homeostasis). - Expected Response: Reticulocytosis peaks in 7-10 days; hemoglobin should rise by >= 1.0 g/dL within 2 to 3 weeks. Therapy must continue for 3 to 6 months after normalization of hemoglobin to",
+    "word_count": 200
+  },
+  {
+    "chunk_id": "doc_anemia_guidelines_chunk_0006",
+    "document_id": "doc_anemia_guidelines",
+    "document_name": "anemia_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Prevention, Diagnosis, and Management of Iron Deficiency Anemia",
+    "source": "World Health Organization (WHO) Nutritional Guidance & American Gastroenterological Association (AGA) Guidelines",
+    "section": "5. Evidence-Based Prevention and Therapeutic Management",
+    "text": "1.0 g/dL within 2 to 3 weeks. Therapy must continue for 3 to 6 months after normalization of hemoglobin to completely replenish bone marrow and tissue ferritin stores. 3. Intravenous (IV) Iron Indications: - Reserved for patients with oral iron intolerance/severe gastrointestinal adverse effects, malabsorption syndromes (celiac disease, post-gastric bypass), active inflammatory bowel disease, chronic kidney disease on hemodialysis, second/third trimester of pregnancy with severe anemia, or ongoing uncorrectable blood loss. Modern IV formulations (ferric carboxymaltose, ferumoxytol, iron isomaltoside) allow rapid repletion with minimal hypersensitivity risk. 4. Obligatory Investigation of Underlying Cause: - In adult men and postmenopausal women with confirmed iron deficiency anemia, bidirectional gastrointestinal endoscopy (esophagogastroduodenoscopy and colonoscopy) is mandatory to exclude occult gastrointestinal neoplasms, regardless of whether fecal occult blood testing is positive.",
+    "word_count": 126
+  },
+  {
+    "chunk_id": "doc_asthma_management_guidelines_chunk_0000",
+    "document_id": "doc_asthma_management_guidelines",
+    "document_name": "asthma_management_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Diagnosis, Pathophysiology, and Stepwise Management of Asthma",
+    "source": "Global Initiative for Asthma (GINA) Comprehensive Strategy & National Institutes of Health (NIH/NHLBI) Guidelines",
+    "section": "Overview",
+    "text": "# Clinical Practice Guidelines: Diagnosis, Pathophysiology, and Stepwise Management of Asthma Source: Global Initiative for Asthma (GINA) Comprehensive Strategy & National Institutes of Health (NIH/NHLBI) Guidelines",
+    "word_count": 26
+  },
+  {
+    "chunk_id": "doc_asthma_management_guidelines_chunk_0001",
+    "document_id": "doc_asthma_management_guidelines",
+    "document_name": "asthma_management_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Diagnosis, Pathophysiology, and Stepwise Management of Asthma",
+    "source": "Global Initiative for Asthma (GINA) Comprehensive Strategy & National Institutes of Health (NIH/NHLBI) Guidelines",
+    "section": "1. Pathophysiology and Clinical Characteristics",
+    "text": "Asthma is a chronic inflammatory disorder of the conducting airways characterized by: - Chronic Airway Inflammation: Infiltration of bronchial mucosa by mast cells, eosinophils, T-helper type 2 (Th2) lymphocytes, and neutrophils. - Airway Hyperresponsiveness: Exaggerated bronchoconstrictor response to various physical, chemical, or biological stimuli. - Variable and Reversible Airflow Obstruction: Dynamic bronchospasm, mucus hypersecretion, mucosal edema, and progressive airway remodeling (subepithelial fibrosis, smooth muscle hypertrophy).",
+    "word_count": 65
+  },
+  {
+    "chunk_id": "doc_asthma_management_guidelines_chunk_0002",
+    "document_id": "doc_asthma_management_guidelines",
+    "document_name": "asthma_management_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Diagnosis, Pathophysiology, and Stepwise Management of Asthma",
+    "source": "Global Initiative for Asthma (GINA) Comprehensive Strategy & National Institutes of Health (NIH/NHLBI) Guidelines",
+    "section": "2. Hallmark Symptoms and Clinical Presentation",
+    "text": "Common clinical symptoms of asthma include: 1. Wheezing: High-pitched musical expiratory whistling sounds produced by turbulent airflow through narrowed airways. 2. Shortness of Breath (Dyspnea): Sensation of air hunger and difficulty exhaling fully. 3. Chest Tightness: Sensation of constriction or pressure across the thoracic cage. 4. Nocturnal Coughing: Persistent, dry, non-productive cough that frequently worsens at night or during the early morning hours (between 2 AM and 5 AM) due to circadian changes in airway caliber and cortisol levels. 5. Fluctuation Over Time: Symptoms characteristically vary in intensity over time and across seasons, often triggered by distinct provoking factors.",
+    "word_count": 99
+  },
+  {
+    "chunk_id": "doc_asthma_management_guidelines_chunk_0003",
+    "document_id": "doc_asthma_management_guidelines",
+    "document_name": "asthma_management_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Diagnosis, Pathophysiology, and Stepwise Management of Asthma",
+    "source": "Global Initiative for Asthma (GINA) Comprehensive Strategy & National Institutes of Health (NIH/NHLBI) Guidelines",
+    "section": "3. Common Provoking Triggers",
+    "text": "- Inhalant Allergens: House dust mites, pet dander, pollens (trees, grasses, weeds), molds, cockroach antigens. - Respiratory Infections: Acute viral upper and lower respiratory tract infections (Rhinovirus, RSV, Influenza). - Physical Activity: Exercise-induced bronchoconstriction (EIB), particularly when exercising in dry, cold ambient conditions. - Environmental Irritants: Tobacco smoke (active or passive second-hand exposure), air pollutants (particulate matter PM2.5, ozone), cleaning chemicals, strong fragrances. - Pharmacological Triggers: Non-selective beta-adrenergic antagonists (including ophthalmic timolol eye drops), aspirin and nonsteroidal anti-inflammatory drugs (NSAIDs) in patients with Aspirin-Exacerbated Respiratory Disease (AERD). - Meteorological Changes: Sudden exposure to cold air, severe humidity fluctuations, or thunderstorm phenomena. - Emotional Stress and Hyperventilation: Laughter, crying, acute anxiety.",
+    "word_count": 110
+  },
+  {
+    "chunk_id": "doc_asthma_management_guidelines_chunk_0004",
+    "document_id": "doc_asthma_management_guidelines",
+    "document_name": "asthma_management_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Diagnosis, Pathophysiology, and Stepwise Management of Asthma",
+    "source": "Global Initiative for Asthma (GINA) Comprehensive Strategy & National Institutes of Health (NIH/NHLBI) Guidelines",
+    "section": "4. Diagnostic Evaluation and Pulmonary Function Testing",
+    "text": "- Spirometry Demonstration of Reversible Airflow Limitation: - Reduced FEV1/FVC ratio (typically < 0.70 in adults or below the lower limit of normal). - Significant bronchodilator reversibility: An increase in FEV1 of > 12% and > 200 mL from baseline 15 minutes after administration of 400 mcg of albuterol/salbutamol. - Peak Expiratory Flow (PEF) Variability: Daily diurnal PEF variation exceeding 10% on twice-daily monitoring over 1 to 2 weeks. - Fractional Excreted Nitric Oxide (FeNO): Biomarker of eosinophilic type 2 airway inflammation; FeNO > 50 ppb supports diagnosis of Th2-driven asthma.",
+    "word_count": 91
+  },
+  {
+    "chunk_id": "doc_asthma_management_guidelines_chunk_0005",
+    "document_id": "doc_asthma_management_guidelines",
+    "document_name": "asthma_management_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Diagnosis, Pathophysiology, and Stepwise Management of Asthma",
+    "source": "Global Initiative for Asthma (GINA) Comprehensive Strategy & National Institutes of Health (NIH/NHLBI) Guidelines",
+    "section": "5. Modern Stepwise Management Framework",
+    "text": "According to GINA fundamental safety paradigms, treatment with Short-Acting Beta-2 Agonist (SABA) alone is no longer recommended due to increased risk of severe exacerbations and asthma-related mortality: - Track 1 (Preferred Reliever Strategy: Anti-inflammatory Reliever): - Low-dose Inhaled Corticosteroid (ICS) combined with Formoterol (rapid-onset, long-acting beta-2 agonist) used as both daily maintenance and as-needed reliever (Single Maintenance and Reliever Therapy - SMART). - Step 1 & 2: As-needed low-dose ICS-formoterol taken whenever symptoms occur. - Step 3: Daily low-dose maintenance ICS-formoterol plus as-needed low-dose ICS-formoterol. - Step 4: Daily medium-dose maintenance ICS-formoterol plus as-needed low-dose ICS-formoterol. - Step 5: High-dose maintenance ICS-formoterol, assessment of phenotypic biomarkers (IgE, blood eosinophils), and consideration of add-on biologic agents (e.g., Omalizumab for severe allergic asthma; Mepolizumab, Benralizumab, Dupilumab for eosinophilic asthma). - Written Asthma Action Plan: Every patient must receive a personalized written plan detailing daily baseline maintenance medications, explicit peak-flow or symptom thresholds indicating clinical deterioration, and immediate steps for acute exacerbations (including oral corticosteroid bursts such as Prednisone 40-50 mg daily for 5 days).",
+    "word_count": 172
+  },
+  {
+    "chunk_id": "doc_cardiovascular_prevention_chunk_0000",
+    "document_id": "doc_cardiovascular_prevention",
+    "document_name": "cardiovascular_prevention.txt",
+    "title": "Clinical Practice Guidelines: Primary Prevention of Cardiovascular Disease & Heart Failure",
+    "source": "American College of Cardiology (ACC) / American Heart Association (AHA) & European Society of Cardiology (ESC)",
+    "section": "Overview",
+    "text": "# Clinical Practice Guidelines: Primary Prevention of Cardiovascular Disease & Heart Failure Source: American College of Cardiology (ACC) / American Heart Association (AHA) & European Society of Cardiology (ESC)",
+    "word_count": 29
+  },
+  {
+    "chunk_id": "doc_cardiovascular_prevention_chunk_0001",
+    "document_id": "doc_cardiovascular_prevention",
+    "document_name": "cardiovascular_prevention.txt",
+    "title": "Clinical Practice Guidelines: Primary Prevention of Cardiovascular Disease & Heart Failure",
+    "source": "American College of Cardiology (ACC) / American Heart Association (AHA) & European Society of Cardiology (ESC)",
+    "section": "1. Cardiovascular Disease Epidemiology and Risk Assessment",
+    "text": "Atherosclerotic cardiovascular disease (ASCVD)\u2014encompassing coronary heart disease, peripheral arterial disease, and cerebrovascular ischemic events\u2014remains the leading cause of global morbidity and mortality. Primary prevention strategies focus on preventing atherogenesis and microvascular remodeling through early identification and aggressive modification of established risk factors. The 10-year risk of first ASCVD event should be estimated in adults aged 40 to 75 using validated multivariable calculators (Pooled Cohort Equations or SCORE2). Risk-enhancing factors include premature family history of ASCVD (males < 55, females < 65), persistent LDL-C >= 160 mg/dL, metabolic syndrome, chronic kidney disease (eGFR 15-59 mL/min), chronic inflammatory conditions (rheumatoid arthritis, psoriasis, HIV), and high-sensitivity C-reactive protein (hs-CRP >= 2.0 mg/L).",
+    "word_count": 109
+  },
+  {
+    "chunk_id": "doc_cardiovascular_prevention_chunk_0002",
+    "document_id": "doc_cardiovascular_prevention",
+    "document_name": "cardiovascular_prevention.txt",
+    "title": "Clinical Practice Guidelines: Primary Prevention of Cardiovascular Disease & Heart Failure",
+    "source": "American College of Cardiology (ACC) / American Heart Association (AHA) & European Society of Cardiology (ESC)",
+    "section": "2. Core Lifestyle and Nutritional Interventions",
+    "text": "- Cardioprotective Diet: Emphasize a Mediterranean or DASH dietary pattern featuring rich intake of vegetables, fruits, legumes, nuts, whole grains, extra virgin olive oil, and lean fish. Eliminate industrial trans fats and strictly restrict sugar-sweetened beverages, ultra-processed foods, and processed red meats. - Physical Activity Regimen: Adults should engage in at least 150 to 300 minutes per week of moderate-intensity aerobic physical activity, or 75 to 150 minutes of vigorous-intensity physical activity. Aerobic exercise improves endothelial nitric oxide bioavailability, enhances insulin sensitivity, lowers blood pressure, and promotes favorable HDL-to-triglyceride ratios. - Tobacco and Nicotine Cessation: Complete avoidance of all forms of smoked and smokeless tobacco as well as electronic nicotine delivery systems. Tobacco smoking promotes endothelial injury, coronary vasospasm, platelet hyperreactivity, and accelerated atheroma destabilization.",
+    "word_count": 125
+  },
+  {
+    "chunk_id": "doc_cardiovascular_prevention_chunk_0003",
+    "document_id": "doc_cardiovascular_prevention",
+    "document_name": "cardiovascular_prevention.txt",
+    "title": "Clinical Practice Guidelines: Primary Prevention of Cardiovascular Disease & Heart Failure",
+    "source": "American College of Cardiology (ACC) / American Heart Association (AHA) & European Society of Cardiology (ESC)",
+    "section": "3. Lipid Management Guidelines",
+    "text": "- Primary Prevention Statin Indications: - Adults aged 20-75 with severe primary hypercholesterolemia (LDL-C >= 190 mg/dL [4.9 mmol/L]) require immediate maximally tolerated high-intensity statin therapy (Atorvastatin 40-80 mg or Rosuvastatin 20-40 mg daily) without prior risk calculation. - Adults aged 40-75 with Diabetes Mellitus: Moderate-intensity statin therapy is indicated regardless of 10-year ASCVD risk score; high-intensity statin is indicated if multiple cardiovascular risk factors coexist. - Adults aged 40-75 with LDL-C 70-189 mg/dL and 10-year ASCVD risk >= 7.5% (intermediate risk) or >= 20% (high risk): Initiate statin therapy to reduce LDL-C by 30% to >= 50% from baseline. - Non-Statin Therapies: Ezetimibe and PCSK9 inhibitors are indicated when targeted LDL-C reduction is inadequate on maximally tolerated statin therapy alone.",
+    "word_count": 121
+  },
+  {
+    "chunk_id": "doc_cardiovascular_prevention_chunk_0004",
+    "document_id": "doc_cardiovascular_prevention",
+    "document_name": "cardiovascular_prevention.txt",
+    "title": "Clinical Practice Guidelines: Primary Prevention of Cardiovascular Disease & Heart Failure",
+    "source": "American College of Cardiology (ACC) / American Heart Association (AHA) & European Society of Cardiology (ESC)",
+    "section": "4. Heart Failure Syndromes: Pathophysiology and Clinical Warning Signs",
+    "text": "Heart failure (HF) represents a clinical syndrome characterized by cardinal symptoms resulting from structural or functional cardiac abnormalities that impair ventricular filling or ejection: - Heart Failure with Reduced Ejection Fraction (HFrEF): Left ventricular ejection fraction (LVEF) <= 40%, typically driven by ischemic myocardial infarction or dilated cardiomyopathy. - Heart Failure with Preserved Ejection Fraction (HFpEF): LVEF >= 50% with objective evidence of spontaneous or provokable increased LV filling pressures, strongly associated with longstanding hypertension, obesity, and advanced age. - Cardinal Clinical Signs: 1. Dyspnea on Exertion and Orthopnea: Paroxysmal nocturnal dyspnea and shortness of breath when recumbent, relieved by sitting upright. 2. Dependent Peripheral Edema: Pitting bilateral lower extremity edema secondary to increased venous hydrostatic pressure and renal neurohormonal fluid retention. 3. Elevated Jugular Venous Distension (JVD) and Hepatojugular Reflux. 4. Pulmonary Rales / Crackles on lung auscultation reflecting pulmonary capillary fluid extravasation. 5. S3 Gallop on cardiac auscultation indicating volume overload and elevated left ventricular filling pressure. 6. Elevated Natriuretic Peptides: B-type natriuretic peptide (BNP >= 35 pg/mL) or N-terminal pro-BNP (NT-proBNP >= 125 pg/mL) possesses high diagnostic sensitivity for heart failure.",
+    "word_count": 184
+  },
+  {
+    "chunk_id": "doc_diabetes_clinical_guidelines_chunk_0000",
+    "document_id": "doc_diabetes_clinical_guidelines",
+    "document_name": "diabetes_clinical_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Diagnosis and Management of Diabetes Mellitus",
+    "source": "American Diabetes Association (ADA) Standards of Medical Care & World Health Organization (WHO) Clinical Guidance",
+    "section": "Overview",
+    "text": "# Clinical Practice Guidelines: Diagnosis and Management of Diabetes Mellitus Source: American Diabetes Association (ADA) Standards of Medical Care & World Health Organization (WHO) Clinical Guidance",
+    "word_count": 26
+  },
+  {
+    "chunk_id": "doc_diabetes_clinical_guidelines_chunk_0001",
+    "document_id": "doc_diabetes_clinical_guidelines",
+    "document_name": "diabetes_clinical_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Diagnosis and Management of Diabetes Mellitus",
+    "source": "American Diabetes Association (ADA) Standards of Medical Care & World Health Organization (WHO) Clinical Guidance",
+    "section": "1. Disease Overview and Pathophysiology",
+    "text": "Diabetes mellitus represents a cluster of metabolic disorders characterized by persistent hyperglycemia resulting from defects in insulin secretion, insulin action, or both. - Type 1 Diabetes Mellitus (T1DM): Characterized by autoimmune destruction of pancreatic beta cells, typically leading to absolute insulin deficiency. - Type 2 Diabetes Mellitus (T2DM): Accounts for over 90% of cases globally, characterized by progressive insulin resistance paired with a relative (rather than absolute) defect in insulin secretion. - Gestational Diabetes Mellitus: Hyperglycemia first recognized during the second or third trimester of pregnancy without prior overt diabetes.",
+    "word_count": 90
+  },
+  {
+    "chunk_id": "doc_diabetes_clinical_guidelines_chunk_0002",
+    "document_id": "doc_diabetes_clinical_guidelines",
+    "document_name": "diabetes_clinical_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Diagnosis and Management of Diabetes Mellitus",
+    "source": "American Diabetes Association (ADA) Standards of Medical Care & World Health Organization (WHO) Clinical Guidance",
+    "section": "2. Hallmark Clinical Symptoms",
+    "text": "Common clinical manifestations of diabetes mellitus include: 1. Polyuria: Excessive urination caused by osmotic diuresis when blood glucose exceeds the renal threshold (typically 180 mg/dL). 2. Polydipsia: Increased thirst triggered by dehydration and intracellular fluid shifts secondary to osmotic diuresis. 3. Polyphagia: Persistent excessive hunger due to cellular energy deprivation despite elevated circulating plasma glucose. 4. Unexplained Weight Loss: Particularly prominent in Type 1 diabetes and uncontrolled Type 2 diabetes due to catabolism of adipose and skeletal muscle tissue. 5. Generalized Fatigue and Lethargy: Decreased glucose utilization in peripheral muscle tissue impairs ATP synthesis. 6. Blurred Vision: Osmotic swelling of the lens in the eye caused by acute fluctuations in blood glucose levels. 7. Frequent or Slow-Healing Infections: Impaired neutrophil function and microvascular compromise predispose to candidiasis, urinary tract infections, and delayed cutaneous wound healing. 8. Peripheral Paresthesias: Bilateral burning or tingling sensation in the feet, indicative of early diabetic sensory neuropathy.",
+    "word_count": 152
+  },
+  {
+    "chunk_id": "doc_diabetes_clinical_guidelines_chunk_0003",
+    "document_id": "doc_diabetes_clinical_guidelines",
+    "document_name": "diabetes_clinical_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Diagnosis and Management of Diabetes Mellitus",
+    "source": "American Diabetes Association (ADA) Standards of Medical Care & World Health Organization (WHO) Clinical Guidance",
+    "section": "3. Diagnostic Criteria",
+    "text": "According to standardized clinical guidelines, diabetes is definitively diagnosed if any of the following criteria are met (confirmed by repeat testing on a separate day unless unequivocal hyperglycemic crisis is present): - Fasting Plasma Glucose (FPG): >= 126 mg/dL (7.0 mmol/L) after an overnight fast of at least 8 hours. - Glycated Hemoglobin (HbA1c): >= 6.5% (48 mmol/mol) measured using an NGSP-certified assay standardized to DCCT. - 2-Hour Oral Glucose Tolerance Test (OGTT): >= 200 mg/dL (11.1 mmol/L) measured 2 hours following ingestion of 75g anhydrous glucose dissolved in water. - Random Plasma Glucose: >= 200 mg/dL (11.1 mmol/L) in an individual presenting with classic symptoms of severe hyperglycemia or hyperglycemic crisis. Prediabetes is categorized by FPG 100-125 mg/dL, 2-hr OGTT 140-199 mg/dL, or HbA1c 5.7%-6.4%.",
+    "word_count": 126
+  },
+  {
+    "chunk_id": "doc_diabetes_clinical_guidelines_chunk_0004",
+    "document_id": "doc_diabetes_clinical_guidelines",
+    "document_name": "diabetes_clinical_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Diagnosis and Management of Diabetes Mellitus",
+    "source": "American Diabetes Association (ADA) Standards of Medical Care & World Health Organization (WHO) Clinical Guidance",
+    "section": "4. Chronic Complications",
+    "text": "Persistent hyperglycemia promotes non-enzymatic glycation of proteins and advanced glycation end-products (AGEs), leading to: - Microvascular Complications: - Diabetic Retinopathy: Leading cause of adult blindness, presenting as non-proliferative microaneurysms or proliferative neovascularization. - Diabetic Nephropathy: Progressive chronic kidney disease characterized by persistent persistent albuminuria (albumin-to-creatinine ratio >= 30 mg/g) and declining GFR. - Diabetic Neuropathy: Distal symmetric sensorimotor polyneuropathy, increasing the risk of foot ulcerations and non-traumatic lower-extremity amputations. - Macrovascular Complications: - Coronary Artery Disease (CAD), Myocardial Infarction, and Ischemic Stroke. - Peripheral Arterial Disease (PAD) causing intermittent claudication.",
+    "word_count": 90
+  },
+  {
+    "chunk_id": "doc_diabetes_clinical_guidelines_chunk_0005",
+    "document_id": "doc_diabetes_clinical_guidelines",
+    "document_name": "diabetes_clinical_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Diagnosis and Management of Diabetes Mellitus",
+    "source": "American Diabetes Association (ADA) Standards of Medical Care & World Health Organization (WHO) Clinical Guidance",
+    "section": "5. Comprehensive Clinical Management",
+    "text": "1. Lifestyle Modification: - Nutritional Therapy: Caloric moderation, dietary fiber intake >= 14g/1000 kcal, reduction of refined carbohydrates and saturated fats. - Physical Activity: At least 150 minutes per week of moderate-intensity aerobic exercise, combined with 2-3 sessions of resistance training. 2. Pharmacotherapy: - First-line oral therapy for T2DM: Metformin (biguanide), which suppresses hepatic gluconeogenesis and improves peripheral insulin sensitivity, unless contraindicated by severe renal impairment (eGFR < 30 mL/min/1.73m\u00b2). - Second-line agents: SGLT2 inhibitors (empagliflozin, dapagliflozin) for cardiovascular and renal protection; GLP-1 receptor agonists (semaglutide, liraglutide) for cardiorenal protection and weight reduction; DPP-4 inhibitors; Sulfonylureas. - Insulin therapy: Essential in T1DM and indicated in T2DM when glycemic targets cannot be attained with non-insulin regimens. 3. Glycemic Targets: - General adult target: HbA1c < 7.0% (53 mmol/mol). - Individualized relaxed targets (< 8.0%) for older adults with limited life expectancy, extensive comorbidities, or severe hypoglycemia history.",
+    "word_count": 146
+  },
+  {
+    "chunk_id": "doc_hypertension_guidelines_chunk_0000",
+    "document_id": "doc_hypertension_guidelines",
+    "document_name": "hypertension_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Prevention, Detection, and Management of High Blood Pressure in Adults",
+    "source": "American College of Cardiology (ACC) / American Heart Association (AHA) & World Health Organization (WHO)",
+    "section": "Overview",
+    "text": "# Clinical Practice Guidelines: Prevention, Detection, and Management of High Blood Pressure in Adults Source: American College of Cardiology (ACC) / American Heart Association (AHA) & World Health Organization (WHO)",
+    "word_count": 30
+  },
+  {
+    "chunk_id": "doc_hypertension_guidelines_chunk_0001",
+    "document_id": "doc_hypertension_guidelines",
+    "document_name": "hypertension_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Prevention, Detection, and Management of High Blood Pressure in Adults",
+    "source": "American College of Cardiology (ACC) / American Heart Association (AHA) & World Health Organization (WHO)",
+    "section": "1. Classification of Blood Pressure",
+    "text": "Blood pressure categories in adults (based on average of >= 2 seated measurements on >= 2 clinical encounters): - Normal: Systolic < 120 mmHg and diastolic < 80 mmHg. - Elevated: Systolic 120-129 mmHg and diastolic < 80 mmHg. - Stage 1 Hypertension: Systolic 130-139 mmHg or diastolic 80-89 mmHg. - Stage 2 Hypertension: Systolic >= 140 mmHg or diastolic >= 90 mmHg. - Hypertensive Crisis: Systolic > 180 mmHg and/or diastolic > 120 mmHg, requiring immediate clinical evaluation. Presence of target organ damage (encephalopathy, acute coronary syndrome, aortic dissection, acute renal failure) distinguishes hypertensive emergency from urgency.",
+    "word_count": 98
+  },
+  {
+    "chunk_id": "doc_hypertension_guidelines_chunk_0002",
+    "document_id": "doc_hypertension_guidelines",
+    "document_name": "hypertension_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Prevention, Detection, and Management of High Blood Pressure in Adults",
+    "source": "American College of Cardiology (ACC) / American Heart Association (AHA) & World Health Organization (WHO)",
+    "section": "2. Etiology and Risk Factors",
+    "text": "Hypertension is categorized into primary (essential) and secondary forms: - Primary (Essential) Hypertension (approx. 90-95% of cases): - Pathogenesis involves multifactorial genetic and environmental interactions, neurohormonal activation (sympathetic nervous system and renin-angiotensin-aldosterone system), and peripheral vascular resistance. - Modifiable risk factors: High dietary sodium intake (> 2,000-2,300 mg/day), low dietary potassium intake, excess adiposity/obesity, physical inactivity, excessive alcohol intake, and chronic psychosocial stress. - Non-modifiable risk factors: Advancing age, family history of premature cardiovascular disease, and chronic kidney disease. - Secondary Hypertension (approx. 5-10% of cases): - Identifiable underlying causes including: Renal parenchymal disease, renovascular hypertension (renal artery stenosis), primary aldosteronism (Conn syndrome), obstructive sleep apnea (OSA), Cushing syndrome, pheochromocytoma, and drug-induced hypertension (NSAIDs, oral contraceptives, systemic corticosteroids, decongestants).",
+    "word_count": 119
+  },
+  {
+    "chunk_id": "doc_hypertension_guidelines_chunk_0003",
+    "document_id": "doc_hypertension_guidelines",
+    "document_name": "hypertension_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Prevention, Detection, and Management of High Blood Pressure in Adults",
+    "source": "American College of Cardiology (ACC) / American Heart Association (AHA) & World Health Organization (WHO)",
+    "section": "3. Clinical Manifestations and End-Organ Damage",
+    "text": "Hypertension is frequently termed the \"silent killer\" because it is usually asymptomatic until target organ damage occurs: - Cardiovascular: Left ventricular hypertrophy (LVH), heart failure with preserved or reduced ejection fraction (HFpEF/HFrEF), coronary artery disease, angina, myocardial infarction, thoracic/abdominal aortic aneurysms. - Cerebrovascular: Transient ischemic attacks (TIA), ischemic strokes, intracerebral hemorrhages, vascular cognitive impairment. - Renal: Hypertensive nephrosclerosis, microalbuminuria, progressive decline in estimated glomerular filtration rate (eGFR). - Retinal: Hypertensive retinopathy including arteriolar narrowing, arteriovenous nicking, flame hemorrhages, cotton-wool spots, and optic disc edema (papilledema).",
+    "word_count": 85
+  },
+  {
+    "chunk_id": "doc_hypertension_guidelines_chunk_0004",
+    "document_id": "doc_hypertension_guidelines",
+    "document_name": "hypertension_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Prevention, Detection, and Management of High Blood Pressure in Adults",
+    "source": "American College of Cardiology (ACC) / American Heart Association (AHA) & World Health Organization (WHO)",
+    "section": "4. Evidence-Based Non-Pharmacological Interventions",
+    "text": "Lifestyle modifications lower systolic blood pressure significantly and serve as the cornerstone of therapy: - Weight Reduction: Achieving and maintaining normal BMI (18.5-24.9 kg/m\u00b2). Expect approximately 1 mmHg systolic reduction per 1 kg of body weight lost. - DASH Diet (Dietary Approaches to Stop Hypertension): Rich in fruits, vegetables, whole grains, and low-fat dairy products, with reduced saturated and total fat. Anticipated SBP reduction: ~11 mmHg. - Dietary Sodium Restriction: Aim for optimal intake < 1,500 mg/day, or at least a 1,000 mg/day reduction. Anticipated SBP reduction: 5-6 mmHg. - Enhanced Potassium Intake: Dietary potassium 3,500-5,000 mg/day (unless contraindicated by chronic kidney disease or potassium-sparing medications). Anticipated SBP reduction: 4-5 mmHg. - Physical Aerobic Exercise: 90-150 minutes/week of moderate aerobic exercise (65-75% heart rate reserve), plus dynamic resistance exercises. Anticipated SBP reduction: 5-8 mmHg. - Alcohol Moderation: Limit consumption to <= 2 standard drinks daily for men and <= 1 for women. Anticipated SBP reduction: ~4 mmHg.",
+    "word_count": 157
+  },
+  {
+    "chunk_id": "doc_hypertension_guidelines_chunk_0005",
+    "document_id": "doc_hypertension_guidelines",
+    "document_name": "hypertension_guidelines.txt",
+    "title": "Clinical Practice Guidelines: Prevention, Detection, and Management of High Blood Pressure in Adults",
+    "source": "American College of Cardiology (ACC) / American Heart Association (AHA) & World Health Organization (WHO)",
+    "section": "5. Pharmacotherapy Guidelines",
+    "text": "For Stage 1 Hypertension with 10-year ASCVD risk >= 10%, or Stage 2 Hypertension: - First-Line Antihypertensive Drug Classes: 1. Thiazide-type Diuretics (Chlorthalidone preferred over hydrochlorothiazide due to prolonged half-life and proven cardiovascular event reduction). 2. Angiotensin-Converting Enzyme (ACE) Inhibitors (e.g., Lisinopril, Enalapril) or Angiotensin Receptor Blockers (ARBs, e.g., Losartan, Valsartan). ACE inhibitors and ARBs should never be used simultaneously. 3. Calcium Channel Blockers (CCBs, dihydropyridine class, e.g., Amlodipine). - Initiation with Two First-Line Agents: Recommended for patients with Stage 2 hypertension and an average BP more than 20/10 mmHg above target. - Target Blood Pressure: < 130/80 mmHg is recommended for most non-institutionalized hypertensive adults.",
+    "word_count": 106
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "qa_01",
+    "question": "What are common symptoms of diabetes?",
+    "domain": "Endocrinology",
+    "target_doc": "doc_diabetes_clinical_guidelines",
+    "ground_truth_concepts": ["polyuria", "polydipsia", "polyphagia", "weight loss", "fatigue", "blurred vision"],
+    "is_hallucination_test": false
+  },
+  {
+    "id": "qa_02",
+    "question": "What are common causes of hypertension?",
+    "domain": "Cardiology",
+    "target_doc": "doc_hypertension_guidelines",
+    "ground_truth_concepts": ["sodium", "obesity", "physical inactivity", "alcohol", "genetics", "aldosteronism"],
+    "is_hallucination_test": false
+  },
+  {
+    "id": "qa_03",
+    "question": "How is asthma generally managed?",
+    "domain": "Pulmonology",
+    "target_doc": "doc_asthma_management_guidelines",
+    "ground_truth_concepts": ["inhaled corticosteroid", "formoterol", "reliever", "action plan", "triggers"],
+    "is_hallucination_test": false
+  },
+  {
+    "id": "qa_04",
+    "question": "How can iron deficiency anemia be prevented?",
+    "domain": "Hematology",
+    "target_doc": "doc_anemia_guidelines",
+    "ground_truth_concepts": ["heme iron", "vitamin c", "legumes", "dietary inhibitors", "supplementation"],
+    "is_hallucination_test": false
+  },
+  {
+    "id": "qa_05",
+    "question": "What are cardinal symptoms and clinical warning signs of heart failure?",
+    "domain": "Cardiology",
+    "target_doc": "doc_cardiovascular_prevention",
+    "ground_truth_concepts": ["dyspnea", "orthopnea", "peripheral edema", "jugular venous distension", "rales"],
+    "is_hallucination_test": false
+  },
+  {
+    "id": "qa_06",
+    "question": "What laboratory tests definitively diagnose diabetes mellitus?",
+    "domain": "Endocrinology",
+    "target_doc": "doc_diabetes_clinical_guidelines",
+    "ground_truth_concepts": ["fasting plasma glucose", "126 mg/dl", "hba1c", "6.5%", "oral glucose tolerance"],
+    "is_hallucination_test": false
+  },
+  {
+    "id": "qa_07",
+    "question": "What are standard first-line antihypertensive medication classes?",
+    "domain": "Cardiology",
+    "target_doc": "doc_hypertension_guidelines",
+    "ground_truth_concepts": ["thiazide", "ace inhibitors", "angiotensin receptor blockers", "calcium channel blockers"],
+    "is_hallucination_test": false
+  },
+  {
+    "id": "qa_08",
+    "question": "What are common environmental triggers for acute asthma flare-ups?",
+    "domain": "Pulmonology",
+    "target_doc": "doc_asthma_management_guidelines",
+    "ground_truth_concepts": ["dust mites", "pollen", "smoke", "viral infections", "cold air", "exercise"],
+    "is_hallucination_test": false
+  }
+]

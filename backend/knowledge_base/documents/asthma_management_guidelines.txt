@@ -1,0 +1,42 @@
+# Clinical Practice Guidelines: Diagnosis, Pathophysiology, and Stepwise Management of Asthma
+Source: Global Initiative for Asthma (GINA) Comprehensive Strategy & National Institutes of Health (NIH/NHLBI) Guidelines
+
+## 1. Pathophysiology and Clinical Characteristics
+Asthma is a chronic inflammatory disorder of the conducting airways characterized by:
+- Chronic Airway Inflammation: Infiltration of bronchial mucosa by mast cells, eosinophils, T-helper type 2 (Th2) lymphocytes, and neutrophils.
+- Airway Hyperresponsiveness: Exaggerated bronchoconstrictor response to various physical, chemical, or biological stimuli.
+- Variable and Reversible Airflow Obstruction: Dynamic bronchospasm, mucus hypersecretion, mucosal edema, and progressive airway remodeling (subepithelial fibrosis, smooth muscle hypertrophy).
+
+## 2. Hallmark Symptoms and Clinical Presentation
+Common clinical symptoms of asthma include:
+1. Wheezing: High-pitched musical expiratory whistling sounds produced by turbulent airflow through narrowed airways.
+2. Shortness of Breath (Dyspnea): Sensation of air hunger and difficulty exhaling fully.
+3. Chest Tightness: Sensation of constriction or pressure across the thoracic cage.
+4. Nocturnal Coughing: Persistent, dry, non-productive cough that frequently worsens at night or during the early morning hours (between 2 AM and 5 AM) due to circadian changes in airway caliber and cortisol levels.
+5. Fluctuation Over Time: Symptoms characteristically vary in intensity over time and across seasons, often triggered by distinct provoking factors.
+
+## 3. Common Provoking Triggers
+- Inhalant Allergens: House dust mites, pet dander, pollens (trees, grasses, weeds), molds, cockroach antigens.
+- Respiratory Infections: Acute viral upper and lower respiratory tract infections (Rhinovirus, RSV, Influenza).
+- Physical Activity: Exercise-induced bronchoconstriction (EIB), particularly when exercising in dry, cold ambient conditions.
+- Environmental Irritants: Tobacco smoke (active or passive second-hand exposure), air pollutants (particulate matter PM2.5, ozone), cleaning chemicals, strong fragrances.
+- Pharmacological Triggers: Non-selective beta-adrenergic antagonists (including ophthalmic timolol eye drops), aspirin and nonsteroidal anti-inflammatory drugs (NSAIDs) in patients with Aspirin-Exacerbated Respiratory Disease (AERD).
+- Meteorological Changes: Sudden exposure to cold air, severe humidity fluctuations, or thunderstorm phenomena.
+- Emotional Stress and Hyperventilation: Laughter, crying, acute anxiety.
+
+## 4. Diagnostic Evaluation and Pulmonary Function Testing
+- Spirometry Demonstration of Reversible Airflow Limitation:
+  - Reduced FEV1/FVC ratio (typically < 0.70 in adults or below the lower limit of normal).
+  - Significant bronchodilator reversibility: An increase in FEV1 of > 12% and > 200 mL from baseline 15 minutes after administration of 400 mcg of albuterol/salbutamol.
+- Peak Expiratory Flow (PEF) Variability: Daily diurnal PEF variation exceeding 10% on twice-daily monitoring over 1 to 2 weeks.
+- Fractional Excreted Nitric Oxide (FeNO): Biomarker of eosinophilic type 2 airway inflammation; FeNO > 50 ppb supports diagnosis of Th2-driven asthma.
+
+## 5. Modern Stepwise Management Framework
+According to GINA fundamental safety paradigms, treatment with Short-Acting Beta-2 Agonist (SABA) alone is no longer recommended due to increased risk of severe exacerbations and asthma-related mortality:
+- Track 1 (Preferred Reliever Strategy: Anti-inflammatory Reliever):
+  - Low-dose Inhaled Corticosteroid (ICS) combined with Formoterol (rapid-onset, long-acting beta-2 agonist) used as both daily maintenance and as-needed reliever (Single Maintenance and Reliever Therapy - SMART).
+  - Step 1 & 2: As-needed low-dose ICS-formoterol taken whenever symptoms occur.
+  - Step 3: Daily low-dose maintenance ICS-formoterol plus as-needed low-dose ICS-formoterol.
+  - Step 4: Daily medium-dose maintenance ICS-formoterol plus as-needed low-dose ICS-formoterol.
+  - Step 5: High-dose maintenance ICS-formoterol, assessment of phenotypic biomarkers (IgE, blood eosinophils), and consideration of add-on biologic agents (e.g., Omalizumab for severe allergic asthma; Mepolizumab, Benralizumab, Dupilumab for eosinophilic asthma).
+- Written Asthma Action Plan: Every patient must receive a personalized written plan detailing daily baseline maintenance medications, explicit peak-flow or symptom thresholds indicating clinical deterioration, and immediate steps for acute exacerbations (including oral corticosteroid bursts such as Prednisone 40-50 mg daily for 5 days).

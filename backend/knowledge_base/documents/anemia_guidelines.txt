@@ -1,0 +1,56 @@
+# Clinical Practice Guidelines: Prevention, Diagnosis, and Management of Iron Deficiency Anemia
+Source: World Health Organization (WHO) Nutritional Guidance & American Gastroenterological Association (AGA) Guidelines
+
+## 1. Definition, Epidemiology, and Physiological Role of Iron
+Anemia is defined by the World Health Organization as a reduction in circulating hemoglobin concentration below physiological thresholds:
+- Adult Men: Hemoglobin < 13.0 g/dL (130 g/L) or hematocrit < 39%.
+- Non-pregnant Adult Women: Hemoglobin < 12.0 g/dL (120 g/L) or hematocrit < 36%.
+- Pregnant Women: Hemoglobin < 11.0 g/dL (110 g/L) in the first and third trimesters, and < 10.5 g/dL in the second trimester.
+
+Iron is an essential trace element required for the synthesis of hemoglobin (oxygen transport in erythrocytes), myoglobin (oxygen storage in myocytes), and cytochrome enzymes (mitochondrial oxidative phosphorylation). Iron deficiency occurs when systemic iron stores (primarily ferritin and hemosiderin in the reticuloendothelial system and hepatocytes) become depleted, leading to impaired erythropoiesis and microcytic hypochromic red blood cell indices.
+
+## 2. Etiology and Primary Mechanisms
+Iron deficiency anemia (IDA) is fundamentally a manifestation of an underlying pathological process rather than an isolated diagnosis. Principal etiologies include:
+1. Chronic Occult Blood Loss:
+   - Gastrointestinal Bleeding: Peptic ulcer disease, erosive gastritis, colorectal malignancy, adenomatous polyps, angiodysplasia, celiac disease, inflammatory bowel disease (Crohn disease, ulcerative colitis), and chronic use of nonsteroidal anti-inflammatory drugs (NSAIDs) or aspirin.
+   - Genitourinary / Gynecological: Heavy menstrual bleeding (menorrhagia), uterine fibroids, endometrial pathology.
+2. Inadequate Dietary Iron Intake: Diets devoid of bioavailable heme iron (strict veganism or malnutrition without adequate micronutrient fortification).
+3. Impaired Gastrointestinal Absorption: Celiac sprue, autoimmune gastritis, Helicobacter pylori infection, prior bariatric surgery (Roux-en-Y gastric bypass), or chronic pharmacotherapy with proton pump inhibitors (PPIs) which impair gastric acidification necessary for ferric-to-ferrous conversion.
+4. Elevated Physiological Demand: Rapid infant and adolescent growth phases, repeated blood donations, and pregnancy/lactation where fetal-placental requirements exceed baseline maternal stores.
+
+## 3. Characteristic Clinical Manifestations
+Clinical signs and symptoms of iron deficiency anemia develop insidiously as tissue oxygen delivery declines:
+- Constitutional Symptoms: Severe generalized fatigue, generalized weakness, decreased exercise tolerance, lethargy, lightheadedness, and impaired cognitive concentration.
+- Cardiovascular Compensatory Signs: Tachycardia, palpitations, flow murmurs, and dyspnea on exertion.
+- Dermatological and Mucocutaneous Signs: Pallor of the skin, conjunctivae, mucous membranes, and palmar creases.
+- Distinct Pathognomonic Features of Severe Iron Deficiency:
+  - Koilonychia: Spoon-shaped, thin, brittle fingernails with raised lateral ridges.
+  - Atrophic Glossitis: Smooth, erythemic, painful depapillated tongue.
+  - Angular Cheilitis: Painful fissures, maceration, and ulceration at the labial commissures.
+  - Pica: Compulsive craving and ingestion of non-nutritive substances, most frequently ice (pagophagia), clay/dirt (geophagia), or starch (amylophagia).
+  - Restless Legs Syndrome (Willis-Ekbom disease): Disagreeable paresthesias in lower extremities relieved by movement.
+
+## 4. Laboratory Diagnostic Evaluation
+- Complete Blood Count (CBC) and Peripheral Blood Smear:
+  - Microcytic (Mean Corpuscular Volume MCV < 80 fL) and hypochromic (Mean Corpuscular Hemoglobin MCH < 27 pg) erythrocytes.
+  - Elevated Red Cell Distribution Width (RDW > 14.5%), reflecting anisocytosis (variation in red blood cell sizes).
+  - Thrombocytosis (reactive platelet count elevation frequently observed).
+- Iron Biomarker Panel:
+  - Serum Ferritin: The single most specific biochemical marker for total body iron stores. Ferritin < 30 ng/mL (< 30 mcg/L) is diagnostic of iron deficiency in the absence of inflammation. In the presence of acute or chronic inflammation (elevated CRP or ESR), ferritin acts as an acute-phase reactant; in such settings, a threshold of ferritin < 100 ng/mL strongly suggests concomitant iron deficiency.
+  - Serum Iron and Total Iron Binding Capacity (TIBC): Low serum iron (< 50 mcg/dL) and high TIBC (> 400 mcg/dL).
+  - Transferrin Saturation (TSAT = [Serum Iron / TIBC] * 100): TSAT < 20% indicates iron-deficient erythropoiesis.
+
+## 5. Evidence-Based Prevention and Therapeutic Management
+1. Dietary Approaches and Nutritional Prevention:
+   - Heme Iron Sources: Red meat (beef, liver), poultry, and fish. Heme iron has high bioavailability (15-35% intestinal absorption) and is unaffected by dietary inhibitors.
+   - Non-Heme Iron Sources: Legumes (lentils, chickpeas, black beans), dark leafy green vegetables (spinach, kale), tofu, and iron-fortified cereals. Non-heme iron has lower bioavailability (2-20%).
+   - Absorption Enhancers: Concomitant consumption of Ascorbic Acid (Vitamin C, >= 200 mg), citric acid, and animal tissue enhances non-heme iron absorption.
+   - Dietary Inhibitors: Tannins and polyphenols (black tea, coffee, red wine), phytates (unrefined grains, legumes), calcium, and antacids significantly inhibit iron absorption; avoid consuming these within 2 hours of iron-rich meals or supplements.
+2. Oral Iron Supplementation:
+   - First-line therapy: Ferrous sulfate, ferrous fumarate, or ferrous gluconate supplying 50-100 mg of elemental iron.
+   - Modern Alternate-Day Dosing: Administering oral iron on alternate days (every 48 hours) or once daily in the morning improves fractional iron absorption by preventing sustained elevations in serum hepcidin (the master regulator of iron homeostasis).
+   - Expected Response: Reticulocytosis peaks in 7-10 days; hemoglobin should rise by >= 1.0 g/dL within 2 to 3 weeks. Therapy must continue for 3 to 6 months after normalization of hemoglobin to completely replenish bone marrow and tissue ferritin stores.
+3. Intravenous (IV) Iron Indications:
+   - Reserved for patients with oral iron intolerance/severe gastrointestinal adverse effects, malabsorption syndromes (celiac disease, post-gastric bypass), active inflammatory bowel disease, chronic kidney disease on hemodialysis, second/third trimester of pregnancy with severe anemia, or ongoing uncorrectable blood loss. Modern IV formulations (ferric carboxymaltose, ferumoxytol, iron isomaltoside) allow rapid repletion with minimal hypersensitivity risk.
+4. Obligatory Investigation of Underlying Cause:
+   - In adult men and postmenopausal women with confirmed iron deficiency anemia, bidirectional gastrointestinal endoscopy (esophagogastroduodenoscopy and colonoscopy) is mandatory to exclude occult gastrointestinal neoplasms, regardless of whether fecal occult blood testing is positive.

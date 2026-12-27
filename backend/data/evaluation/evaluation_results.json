@@ -1,0 +1,19 @@
+{
+  "status": "evaluated",
+  "sample_size": 8,
+  "retrieval": {
+    "precision_at_3": 0.9583,
+    "recall_at_3": 1.0,
+    "mrr": 1.0
+  },
+  "answer_quality": {
+    "faithfulness_baseline": 0.4538,
+    "faithfulness_adaptive": 0.4538
+  },
+  "adaptive_correction": {
+    "corrections_triggered": 2,
+    "verification_success_rate": 0.0,
+    "mean_risk_before": 0.9688,
+    "mean_risk_after": 0.9991
+  }
+}

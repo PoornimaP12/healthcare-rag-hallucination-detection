@@ -1,0 +1,49 @@
+# Clinical Practice Guidelines: Diagnosis and Management of Diabetes Mellitus
+Source: American Diabetes Association (ADA) Standards of Medical Care & World Health Organization (WHO) Clinical Guidance
+
+## 1. Disease Overview and Pathophysiology
+Diabetes mellitus represents a cluster of metabolic disorders characterized by persistent hyperglycemia resulting from defects in insulin secretion, insulin action, or both. 
+- Type 1 Diabetes Mellitus (T1DM): Characterized by autoimmune destruction of pancreatic beta cells, typically leading to absolute insulin deficiency.
+- Type 2 Diabetes Mellitus (T2DM): Accounts for over 90% of cases globally, characterized by progressive insulin resistance paired with a relative (rather than absolute) defect in insulin secretion.
+- Gestational Diabetes Mellitus: Hyperglycemia first recognized during the second or third trimester of pregnancy without prior overt diabetes.
+
+## 2. Hallmark Clinical Symptoms
+Common clinical manifestations of diabetes mellitus include:
+1. Polyuria: Excessive urination caused by osmotic diuresis when blood glucose exceeds the renal threshold (typically 180 mg/dL).
+2. Polydipsia: Increased thirst triggered by dehydration and intracellular fluid shifts secondary to osmotic diuresis.
+3. Polyphagia: Persistent excessive hunger due to cellular energy deprivation despite elevated circulating plasma glucose.
+4. Unexplained Weight Loss: Particularly prominent in Type 1 diabetes and uncontrolled Type 2 diabetes due to catabolism of adipose and skeletal muscle tissue.
+5. Generalized Fatigue and Lethargy: Decreased glucose utilization in peripheral muscle tissue impairs ATP synthesis.
+6. Blurred Vision: Osmotic swelling of the lens in the eye caused by acute fluctuations in blood glucose levels.
+7. Frequent or Slow-Healing Infections: Impaired neutrophil function and microvascular compromise predispose to candidiasis, urinary tract infections, and delayed cutaneous wound healing.
+8. Peripheral Paresthesias: Bilateral burning or tingling sensation in the feet, indicative of early diabetic sensory neuropathy.
+
+## 3. Diagnostic Criteria
+According to standardized clinical guidelines, diabetes is definitively diagnosed if any of the following criteria are met (confirmed by repeat testing on a separate day unless unequivocal hyperglycemic crisis is present):
+- Fasting Plasma Glucose (FPG): >= 126 mg/dL (7.0 mmol/L) after an overnight fast of at least 8 hours.
+- Glycated Hemoglobin (HbA1c): >= 6.5% (48 mmol/mol) measured using an NGSP-certified assay standardized to DCCT.
+- 2-Hour Oral Glucose Tolerance Test (OGTT): >= 200 mg/dL (11.1 mmol/L) measured 2 hours following ingestion of 75g anhydrous glucose dissolved in water.
+- Random Plasma Glucose: >= 200 mg/dL (11.1 mmol/L) in an individual presenting with classic symptoms of severe hyperglycemia or hyperglycemic crisis.
+Prediabetes is categorized by FPG 100-125 mg/dL, 2-hr OGTT 140-199 mg/dL, or HbA1c 5.7%-6.4%.
+
+## 4. Chronic Complications
+Persistent hyperglycemia promotes non-enzymatic glycation of proteins and advanced glycation end-products (AGEs), leading to:
+- Microvascular Complications:
+  - Diabetic Retinopathy: Leading cause of adult blindness, presenting as non-proliferative microaneurysms or proliferative neovascularization.
+  - Diabetic Nephropathy: Progressive chronic kidney disease characterized by persistent persistent albuminuria (albumin-to-creatinine ratio >= 30 mg/g) and declining GFR.
+  - Diabetic Neuropathy: Distal symmetric sensorimotor polyneuropathy, increasing the risk of foot ulcerations and non-traumatic lower-extremity amputations.
+- Macrovascular Complications:
+  - Coronary Artery Disease (CAD), Myocardial Infarction, and Ischemic Stroke.
+  - Peripheral Arterial Disease (PAD) causing intermittent claudication.
+
+## 5. Comprehensive Clinical Management
+1. Lifestyle Modification:
+   - Nutritional Therapy: Caloric moderation, dietary fiber intake >= 14g/1000 kcal, reduction of refined carbohydrates and saturated fats.
+   - Physical Activity: At least 150 minutes per week of moderate-intensity aerobic exercise, combined with 2-3 sessions of resistance training.
+2. Pharmacotherapy:
+   - First-line oral therapy for T2DM: Metformin (biguanide), which suppresses hepatic gluconeogenesis and improves peripheral insulin sensitivity, unless contraindicated by severe renal impairment (eGFR < 30 mL/min/1.73m²).
+   - Second-line agents: SGLT2 inhibitors (empagliflozin, dapagliflozin) for cardiovascular and renal protection; GLP-1 receptor agonists (semaglutide, liraglutide) for cardiorenal protection and weight reduction; DPP-4 inhibitors; Sulfonylureas.
+   - Insulin therapy: Essential in T1DM and indicated in T2DM when glycemic targets cannot be attained with non-insulin regimens.
+3. Glycemic Targets:
+   - General adult target: HbA1c < 7.0% (53 mmol/mol).
+   - Individualized relaxed targets (< 8.0%) for older adults with limited life expectancy, extensive comorbidities, or severe hypoglycemia history.

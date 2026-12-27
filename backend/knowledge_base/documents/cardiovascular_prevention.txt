@@ -1,0 +1,30 @@
+# Clinical Practice Guidelines: Primary Prevention of Cardiovascular Disease & Heart Failure
+Source: American College of Cardiology (ACC) / American Heart Association (AHA) & European Society of Cardiology (ESC)
+
+## 1. Cardiovascular Disease Epidemiology and Risk Assessment
+Atherosclerotic cardiovascular disease (ASCVD)—encompassing coronary heart disease, peripheral arterial disease, and cerebrovascular ischemic events—remains the leading cause of global morbidity and mortality. Primary prevention strategies focus on preventing atherogenesis and microvascular remodeling through early identification and aggressive modification of established risk factors.
+The 10-year risk of first ASCVD event should be estimated in adults aged 40 to 75 using validated multivariable calculators (Pooled Cohort Equations or SCORE2). Risk-enhancing factors include premature family history of ASCVD (males < 55, females < 65), persistent LDL-C >= 160 mg/dL, metabolic syndrome, chronic kidney disease (eGFR 15-59 mL/min), chronic inflammatory conditions (rheumatoid arthritis, psoriasis, HIV), and high-sensitivity C-reactive protein (hs-CRP >= 2.0 mg/L).
+
+## 2. Core Lifestyle and Nutritional Interventions
+- Cardioprotective Diet: Emphasize a Mediterranean or DASH dietary pattern featuring rich intake of vegetables, fruits, legumes, nuts, whole grains, extra virgin olive oil, and lean fish. Eliminate industrial trans fats and strictly restrict sugar-sweetened beverages, ultra-processed foods, and processed red meats.
+- Physical Activity Regimen: Adults should engage in at least 150 to 300 minutes per week of moderate-intensity aerobic physical activity, or 75 to 150 minutes of vigorous-intensity physical activity. Aerobic exercise improves endothelial nitric oxide bioavailability, enhances insulin sensitivity, lowers blood pressure, and promotes favorable HDL-to-triglyceride ratios.
+- Tobacco and Nicotine Cessation: Complete avoidance of all forms of smoked and smokeless tobacco as well as electronic nicotine delivery systems. Tobacco smoking promotes endothelial injury, coronary vasospasm, platelet hyperreactivity, and accelerated atheroma destabilization.
+
+## 3. Lipid Management Guidelines
+- Primary Prevention Statin Indications:
+  - Adults aged 20-75 with severe primary hypercholesterolemia (LDL-C >= 190 mg/dL [4.9 mmol/L]) require immediate maximally tolerated high-intensity statin therapy (Atorvastatin 40-80 mg or Rosuvastatin 20-40 mg daily) without prior risk calculation.
+  - Adults aged 40-75 with Diabetes Mellitus: Moderate-intensity statin therapy is indicated regardless of 10-year ASCVD risk score; high-intensity statin is indicated if multiple cardiovascular risk factors coexist.
+  - Adults aged 40-75 with LDL-C 70-189 mg/dL and 10-year ASCVD risk >= 7.5% (intermediate risk) or >= 20% (high risk): Initiate statin therapy to reduce LDL-C by 30% to >= 50% from baseline.
+- Non-Statin Therapies: Ezetimibe and PCSK9 inhibitors are indicated when targeted LDL-C reduction is inadequate on maximally tolerated statin therapy alone.
+
+## 4. Heart Failure Syndromes: Pathophysiology and Clinical Warning Signs
+Heart failure (HF) represents a clinical syndrome characterized by cardinal symptoms resulting from structural or functional cardiac abnormalities that impair ventricular filling or ejection:
+- Heart Failure with Reduced Ejection Fraction (HFrEF): Left ventricular ejection fraction (LVEF) <= 40%, typically driven by ischemic myocardial infarction or dilated cardiomyopathy.
+- Heart Failure with Preserved Ejection Fraction (HFpEF): LVEF >= 50% with objective evidence of spontaneous or provokable increased LV filling pressures, strongly associated with longstanding hypertension, obesity, and advanced age.
+- Cardinal Clinical Signs:
+  1. Dyspnea on Exertion and Orthopnea: Paroxysmal nocturnal dyspnea and shortness of breath when recumbent, relieved by sitting upright.
+  2. Dependent Peripheral Edema: Pitting bilateral lower extremity edema secondary to increased venous hydrostatic pressure and renal neurohormonal fluid retention.
+  3. Elevated Jugular Venous Distension (JVD) and Hepatojugular Reflux.
+  4. Pulmonary Rales / Crackles on lung auscultation reflecting pulmonary capillary fluid extravasation.
+  5. S3 Gallop on cardiac auscultation indicating volume overload and elevated left ventricular filling pressure.
+  6. Elevated Natriuretic Peptides: B-type natriuretic peptide (BNP >= 35 pg/mL) or N-terminal pro-BNP (NT-proBNP >= 125 pg/mL) possesses high diagnostic sensitivity for heart failure.
